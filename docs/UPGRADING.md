@@ -3,6 +3,7 @@
 ## Table of contents
 
 - [Unreleased](#unreleased)
+- [To 2.7.1](#to-271)
 - [To 2.7.0](#to-270)
 - [To 2.6.1](#to-261)
 - [To 2.6.0](#to-260)
@@ -47,6 +48,14 @@
   - [Twig-CS-Fixer (maintainers)](#twig-cs-fixer-maintainers)
 
 ## Unreleased
+
+## To 2.7.1
+
+From **2.7.0**:
+
+```bash
+composer update nowo-tech/password-toggle-bundle
+```
 
 ## To 2.7.0
 
