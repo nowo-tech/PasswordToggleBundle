@@ -74,7 +74,7 @@ renders exactly as before (its constructor gains an optional 3rd argument, a tra
   the bundle script is emitted once per request). Check host form themes that customise those fields: a
   `_<field>_widget` block still wins; a theme block `password_widget` no longer applies to them (`toggle_password_widget`
   renders the input through `form_widget_simple`). Fields that must stay bare: `'toggle' => false`. A host extension
-  that did the same (e.g. Beacon's `PasswordToggleEverywhereExtension`) must be removed when you turn this on.
+  that did the same (for example a host's own `PasswordToggleEverywhereExtension`) must be removed when you turn this on.
 - **`translation_domain: NowoPasswordToggleBundle`** translates the default `Show` / `Hide` labels (7 locales); set
   `visible_label: show` / `hidden_label: hide` for "Show password" / "Hide password". Custom labels become translation
   keys of that domain (untranslated keys print as is).
