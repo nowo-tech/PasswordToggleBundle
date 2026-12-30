@@ -119,12 +119,13 @@ As an integrator, I set bundle-wide defaults in YAML and override per field in f
 - **FR-CSP-001**: In `javascript: web_component` (default) the widget MUST emit `nowo-password-toggle.js` once per request with `nonce` taken from the request attribute named by `csp_nonce_attribute` (default `csp_nonce`), omitting the attribute when empty.
 - **FR-CSP-002**: In `javascript: stimulus` the widget MUST NOT emit a `<script>` and MUST render `data-controller` (configurable `stimulus_controller`), label values, button target and `data-action` for `toggle` / `keydown`, plus `data-nowo-password-toggle-init="1"` to prevent double binding; `assets/controllers/password_toggle_controller.js` implements it. In `javascript: none` no `<script>` is emitted.
 - **FR-ASSET-001**: `toggle_password.scss` / `toggle_password.css` MUST style container, button hover/focus rings, and input-group alignment for accessibility.
+- **FR-ASSET-002**: `nowo-password-toggle.js` MUST define the `<nowo-password-toggle>` element and enhance `.form-password-toggle` hosts with event delegation, without inline event handlers (CSP-safe).
 
 ---
 
 ## Success Criteria
 
-- **SC-001**: **11/11** production files mapped in [`code-inventory.md`](code-inventory.md).
+- **SC-001**: **21/21** production files mapped in [`code-inventory.md`](code-inventory.md).
 - **SC-002**: Toggle works in demo with Live Components and keyboard navigation.
 - **SC-003**: PHPUnit + PHPStan pass (`composer qa`).
 - **SC-004**: Widget functions without Stimulus or external JS bundles.
