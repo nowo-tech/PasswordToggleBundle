@@ -124,7 +124,7 @@ As an integrator, I set bundle-wide defaults in YAML and override per field in f
 
 ## Success Criteria
 
-- **SC-001**: **11/11** production files mapped in [`code-inventory.md`](code-inventory.md).
+- **SC-001**: **21/21** production files mapped in [`code-inventory.md`](code-inventory.md).
 - **SC-002**: Toggle works in demo with Live Components and keyboard navigation.
 - **SC-003**: PHPUnit + PHPStan pass (`composer qa`).
 - **SC-004**: Widget functions without Stimulus or external JS bundles.
