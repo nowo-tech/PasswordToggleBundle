@@ -478,7 +478,7 @@ Dependency refresh, single PHP 8.5 demo with safe demo targets, open-PR/raw-form
 ### Added
 
 - **Demo with FrankenPHP**: New documentation and setup for running demos with FrankenPHP (development and production)
-  - Added [docs/DEMO-FRANKENPHP.md](docs/DEMO-FRANKENPHP.md) with instructions for FrankenPHP, Caddyfile, and PHP dev ini
+  - Added [docs/DEMO-FRANKENPHP.md](DEMO-FRANKENPHP.md) with instructions for FrankenPHP, Caddyfile, and PHP dev ini
   - README links to the new demo doc for development and production usage
 
 ### Changed

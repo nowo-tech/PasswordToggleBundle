@@ -165,7 +165,7 @@ The host tag is `<nowo-password-toggle>` (light DOM: native password input + tog
   `@import '@nowo-tech/password-toggle-bundle/src/Resources/public/css/toggle_password.scss';`
 - **Option 3:** Style the classes yourself: `.input-group-text.cursor-pointer`, `.form-password-toggle`, etc.
 
-See the main [README](../../README.md#styling) for more styling details.
+See the main [README](../README.md#styling) for more styling details.
 
 ## Content Security Policy (CSP)
 
